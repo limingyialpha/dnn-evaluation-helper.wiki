@@ -32,3 +32,5 @@ Please add typing hints for **every** single method and class(see 3)<br>
 4. pillow/PIL: image processing and manipulation: image manipulation <br> See: [How to Load and Manipulate Images for Deep Learning in Python With PIL/Pillow](https://machinelearningmastery.com/how-to-load-and-manipulate-images-for-deep-learning-in-python-with-pil-pillow/)
 5. pickle: object serialization and deserialization <br> See: [The Python pickle Module: How to Persist Objects in Python](https://realpython.com/python-pickle-module/#serialization-in-python)<br> Potential problem: [Unable to load files using pickle and multiple modules](https://stackoverflow.com/questions/27732354/unable-to-load-files-using-pickle-and-multiple-modules)
 6. numpy: scientific computing <br> See: Vorlesungen
+
+# Software Arichitecture
