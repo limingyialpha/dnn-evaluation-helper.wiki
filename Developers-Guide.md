@@ -34,5 +34,30 @@ Please add typing hints for **every** single method and class(see 3)<br>
 6. numpy: scientific computing <br> See: Vorlesungen
 
 # Software Arichitecture
+The project follows a **Strichted Layered Architecture**:<br> A package in n level layer can only access the layer direct under it, the n-1 level layer.
+
+* Layer 0: resources
+* Layer 1: reference, dnn
+* Layer 2: questionnaire
+* Layer 3: stats
+
+Each package has only one interface that allows the package in the layer direct above it to access its functionalities.<br>
+These interfaces are the only public class in their packages.
+
+The utilities package is outside the scope of the "**Strichted Layered Architecture**".<br>
+It provides functionalities for all other packages.
+
+The resources package has no application logic and only offers resources for the next upper level packages, the reference and dnn packages
+
+# Package diagram
+A -> B means B depends on A and B uses the functionality of A
 ![Package diagram](https://github.com/limingyialpha/dnn-evaluation-helper/blob/develop/docs/architecture/packages.png)
+
+# Package descriptions
+* **utilities**: provides utility objects like image, excel worksheet and pixels
+* **resources**: provides resources for **reference** and **dnn**
+* **reference**: data structures, logic and masks of the reference questionnaire, provides reference for **questionnaire**
+* **dnn**: Deep Neural Network, provides box classifier for **questionnaire**
+* **questionnaire**: data structures, logic of the scanned questionnaires, provides data for **stats**
+* **stats**: generates statistics from questionnaires
 
