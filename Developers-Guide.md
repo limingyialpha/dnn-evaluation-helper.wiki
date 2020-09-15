@@ -7,9 +7,20 @@
 * **Pycharm** <br> IDE <br> Please download the latest community version* **Anaconda** <br>  open-source distribution of the Python programming languages for data science <br> Please download the latest version 3.8--- and choose the **anaconda** as the interpreter in **Pycharm**
 
 
-# Coding styles
+# Programming guidelines
+
+## Project, package, module, class structures and a little bit of OOP
 Please follow the following guidelines while coding:
 1. [Python Modules and Packages – An Introduction](https://realpython.com/python-modules-packages/)
 2. [Project Structure and Imports](https://dev.to/codemouse92/dead-simple-python-project-structure-and-imports-38c6#:~:text=Organize%20your%20modules%20into%20packages,root%20of%20your%20project's%20repository.)
+3. [Python's Instance, Class, and Static Methods Demystified](https://realpython.com/instance-class-and-static-methods-demystified/)
+4. [Differences between Public and Protected members](https://stackoverflow.com/questions/14671487/what-is-the-difference-in-python-attributes-with-underscore-in-front-and-back)
 
-
+## Coding styles
+Please **strictly** fllows the naming conventions(see 1)<br>
+Please documents **everything that needs to be documented**(see 2)<br>
+Please add typing hints for **every** single methods(see 3)<br>
+1. [Python Naming Conventions](https://visualgit.readthedocs.io/en/latest/pages/naming_convention.html)
+2. [Documenting Python Code: A Complete Guide](https://realpython.com/documenting-python-code/#commenting-vs-documenting-code)
+3. [Python Type Checking (Guide)](https://realpython.com/python-type-checking/#type-systems)<br> [How do I specify that the return type of a method is the same as the class itself?](https://stackoverflow.com/questions/33533148/how-do-i-specify-that-the-return-type-of-a-method-is-the-same-as-the-class-itsel)
+4. [Python String Formatting Best Practices](https://realpython.com/python-string-formatting/#3-string-interpolation-f-strings-python-36)
