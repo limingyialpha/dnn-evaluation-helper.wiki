@@ -26,8 +26,9 @@ Please add typing hints for **every** single method and class(see 3)<br>
 4. [Python String Formatting Best Practices](https://realpython.com/python-string-formatting/#3-string-interpolation-f-strings-python-36)
 
 # Libraries:
-1. importlib<br> See: [Resource import in "Python import: Advanced Techniques and Tips"](https://realpython.com/python-import/)
-2. pathlib<br> See: [Python 3's pathlib Module: Taming the File System](https://realpython.com/python-pathlib/)
-3. openpyxl<br> See: [A Guide to Excel Spreadsheets in Python With openpyxl](https://realpython.com/openpyxl-excel-spreadsheets-python/)
-4. pillow/PIL<br> See: [How to Load and Manipulate Images for Deep Learning in Python With PIL/Pillow](https://machinelearningmastery.com/how-to-load-and-manipulate-images-for-deep-learning-in-python-with-pil-pillow/)
-5. pickle <br> See: [The Python pickle Module: How to Persist Objects in Python](https://realpython.com/python-pickle-module/#serialization-in-python)<br> Potential problem: [Unable to load files using pickle and multiple modules](https://stackoverflow.com/questions/27732354/unable-to-load-files-using-pickle-and-multiple-modules)
+1. importlib: managing resource imports<br> See: [Resource import in "Python import: Advanced Techniques and Tips"](https://realpython.com/python-import/)
+2. pathlib: dealing with file systems<br> See: [Python 3's pathlib Module: Taming the File System](https://realpython.com/python-pathlib/)
+3. openpyxl: excel reading and writing<br> See: [A Guide to Excel Spreadsheets in Python With openpyxl](https://realpython.com/openpyxl-excel-spreadsheets-python/)
+4. pillow/PIL: image processing and manipulation: image manipulation <br> See: [How to Load and Manipulate Images for Deep Learning in Python With PIL/Pillow](https://machinelearningmastery.com/how-to-load-and-manipulate-images-for-deep-learning-in-python-with-pil-pillow/)
+5. pickle: object serialization and deserialization <br> See: [The Python pickle Module: How to Persist Objects in Python](https://realpython.com/python-pickle-module/#serialization-in-python)<br> Potential problem: [Unable to load files using pickle and multiple modules](https://stackoverflow.com/questions/27732354/unable-to-load-files-using-pickle-and-multiple-modules)
+6. numpy: scientific computing <br> See: Vorlesungen
