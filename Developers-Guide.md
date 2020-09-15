@@ -19,8 +19,15 @@ Please follow the following guidelines while coding:
 ## Coding styles
 Please **strictly** fllows the naming conventions(see 1)<br>
 Please documents **everything that needs to be documented**(see 2)<br>
-Please add typing hints for **every** single methods(see 3)<br>
+Please add typing hints for **every** single method and class(see 3)<br>
 1. [Python Naming Conventions](https://visualgit.readthedocs.io/en/latest/pages/naming_convention.html)
 2. [Documenting Python Code: A Complete Guide](https://realpython.com/documenting-python-code/#commenting-vs-documenting-code)
 3. [Python Type Checking (Guide)](https://realpython.com/python-type-checking/#type-systems)<br> [How do I specify that the return type of a method is the same as the class itself?](https://stackoverflow.com/questions/33533148/how-do-i-specify-that-the-return-type-of-a-method-is-the-same-as-the-class-itsel)
 4. [Python String Formatting Best Practices](https://realpython.com/python-string-formatting/#3-string-interpolation-f-strings-python-36)
+
+# Libraries:
+1. importlib<br> See: [Resource import in "Python import: Advanced Techniques and Tips"](https://realpython.com/python-import/)
+2. pathlib<br> See: [Python 3's pathlib Module: Taming the File System](https://realpython.com/python-pathlib/)
+3. openpyxl<br> See: [A Guide to Excel Spreadsheets in Python With openpyxl](https://realpython.com/openpyxl-excel-spreadsheets-python/)
+4. pillow/PIL<br> See: [How to Load and Manipulate Images for Deep Learning in Python With PIL/Pillow](https://machinelearningmastery.com/how-to-load-and-manipulate-images-for-deep-learning-in-python-with-pil-pillow/)
+5. pickle <br> See: [The Python pickle Module: How to Persist Objects in Python](https://realpython.com/python-pickle-module/#serialization-in-python)<br> Potential problem: [Unable to load files using pickle and multiple modules](https://stackoverflow.com/questions/27732354/unable-to-load-files-using-pickle-and-multiple-modules)
