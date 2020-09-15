@@ -34,3 +34,5 @@ Please add typing hints for **every** single method and class(see 3)<br>
 6. numpy: scientific computing <br> See: Vorlesungen
 
 # Software Arichitecture
+![Package diagram](https://github.com/limingyialpha/dnn-evaluation-helper/blob/develop/docs/architecture/packages.png)
+
