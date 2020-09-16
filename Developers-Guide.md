@@ -18,7 +18,7 @@ Please follow the following guidelines while coding:
 
 ## Coding styles
 Please **strictly** fllows the naming conventions(see 1)<br>
-Please documents **everything that needs to be documented**(see 2)<br>
+Please document **everything that needs to be documented**(see 2) and set the Docstring format in **Pycharm**-> **Python Intergrated Tools** to **NumPy**.<br>
 Please add typing hints for **every** single method and class(see 3)<br>
 1. [Python Naming Conventions](https://visualgit.readthedocs.io/en/latest/pages/naming_convention.html)
 2. [Documenting Python Code: A Complete Guide](https://realpython.com/documenting-python-code/#commenting-vs-documenting-code)
