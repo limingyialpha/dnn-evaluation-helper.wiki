@@ -1,5 +1,8 @@
 # Developing Tools
 
+***
+
+
 * **Slack** <br> communication and discussion
 * **Zoom**  <br> online meeting <br> Please download the desktop version or the built-in version in **Slack apps**
 * **Git** <br> version control <br> Please download the git
@@ -8,6 +11,9 @@
 
 
 # Programming guidelines
+
+***
+
 
 ## Project, package, module, class structures and a little bit of OOP
 Please follow the following guidelines while coding:
@@ -34,6 +40,9 @@ Please add typing hints for **every** single method and class(see 3)<br>
 6. numpy: scientific computing <br> See: Vorlesungen
 
 # Software Arichitecture
+
+***
+
 The project follows a **Strichted Layered Architecture**:<br> A package in n level layer can only access the layer direct under it, the n-1 level layer.
 
 * Layer 0: resources
