@@ -32,6 +32,8 @@ Please add typing hints for **every** single method and class(see 3)<br>
 4. [Python String Formatting Best Practices](https://realpython.com/python-string-formatting/#3-string-interpolation-f-strings-python-36)
 
 # Libraries:
+***
+
 1. importlib: managing resource imports<br> See: [Resource import in "Python import: Advanced Techniques and Tips"](https://realpython.com/python-import/)
 2. pathlib: dealing with file systems<br> See: [Python 3's pathlib Module: Taming the File System](https://realpython.com/python-pathlib/)
 3. openpyxl: excel reading and writing<br> See: [A Guide to Excel Spreadsheets in Python With openpyxl](https://realpython.com/openpyxl-excel-spreadsheets-python/)
