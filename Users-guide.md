@@ -5,13 +5,10 @@ To test the functionality of the project, you should do the followings:
 3. Open the project top-level folder with the file explore and unzip the templates/templates.zip
 4. Download Anaconda, open the Anaconda Navigator and create a new environment
 5. In the newly created environment, install the following packages:
-    1. libopencv
-    2. numpy
-    3. opencv
-    4. openpyxl
-    5. pillow
-    6. py-opencv
-    7. tqdm
+    1. numpy
+    2. openpyxl
+    3. pillow
+    4. tqdm
 6. After the installation of the pacakges above, activate this encironment and install the CMD.exe Prompt in this environment
 7. Open the CMD.exe Prompt and change directory to the top-level directory of the cloned Repo
 8. Run the following command: python -m app
